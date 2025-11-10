@@ -12,8 +12,11 @@ vendor/
 .gradle
 .idea
 # Dependency directories
+**/node_modules/
 node_modules/
 package-lock.json
+yarn.lock
+
 # Ignore Gradle build output directory
 build
 # Ignore Maven build output directory
@@ -23,12 +26,15 @@ target
 .classpath
 .settings
 
+# Binary files and directories (at all levels)
+**/bin/
+bin/
+*.bin
+
 # installed Fabric binaries etc.
-/bin/
 builders/
 config/
 external-chaincode/
 install-fabric.sh
-bin
 # override the ignore of all config/ folders
 !full-stack-asset-transfer-guide/infrastructure/sample-network/config
